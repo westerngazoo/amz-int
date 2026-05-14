@@ -1,0 +1,36 @@
+# CMake build output
+build/
+out/
+cmake-build-*/
+
+# Compiled artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# CMake generated files that don't belong in source control
+CMakeCache.txt
+CMakeFiles/
+CTestTestfile.cmake
+Makefile
+cmake_install.cmake
+_deps/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.clangd/
+compile_commands.json
+
+# Photos are part of the study record — commit them.
+# If they grow too large, uncomment the line below and use Git LFS instead.
+# topics/*/exercises/*/photos/
